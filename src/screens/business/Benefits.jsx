@@ -77,11 +77,14 @@ export function TrendView({ business }) {
         </Card>
       )}
       <Card title={L("Sales and costs by month", "Mauzo na gharama kwa mwezi")}>
-        <div className="bars">
+        <div className="mbars" role="list">
           {series.map((r) => (
-            <div key={r.month}>
-              <div className="bar-row"><span>{monthLabel(r.month, lang)}{r.partial ? "*" : ""}</span><div className="bar-track"><i style={{ width: `${(r.sales / max) * 100}%`, background: "var(--green)" }} /></div><span className="mono right">{money(r.sales)}</span></div>
-              <div className="bar-row"><span /><div className="bar-track"><i style={{ width: `${(r.costs / max) * 100}%`, background: "#e8a33d" }} /></div><span className="mono right small muted">{money(r.costs)}</span></div>
+            <div key={r.month} className="mrow" role="listitem">
+              <span className="mlabel">{monthLabel(r.month, lang)}{r.partial ? "*" : ""}</span>
+              <span className="mtrack"><i style={{ width: `${max ? Math.max(r.sales ? 1 : 0, (r.sales / max) * 100) : 0}%`, background: "var(--green)" }} /></span>
+              <span className="mval">{money(r.sales)}</span>
+              <span className="mtrack"><i style={{ width: `${max ? Math.max(r.costs ? 1 : 0, (r.costs / max) * 100) : 0}%`, background: "#e8a33d" }} /></span>
+              <span className="mval muted">{money(r.costs)}</span>
             </div>
           ))}
         </div>
