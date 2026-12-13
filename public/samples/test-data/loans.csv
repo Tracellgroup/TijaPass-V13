@@ -1,0 +1,33 @@
+﻿loan_id,business_id,fsp_id,fsp_name,loan_type,purpose,requested_date,requested_amount,status,offered_date,offered_principal,annual_rate_pct,fee_pct,frequency,instalments,disbursed_date,declined_reason
+TL-001,TPDEMO-B59,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-09-18,600000,disbursed,2026-09-19,500000,18,2,monthly,3,2026-09-22,
+TL-002,TPDEMO-B26,FSP-C,Chama SACCOS (test),asset,Equipment from supplier quote,2026-09-19,950000,disbursed,2026-09-20,950000,18,2,monthly,4,2026-09-23,
+TL-003,TPDEMO-B07,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-09-20,1200000,disbursed,2026-09-24,1200000,18,2,weekly,12,2026-09-26,
+TL-004,TPDEMO-B08,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-11-13,900000,disbursed,2026-11-17,900000,22,2,monthly,4,2026-11-21,
+TL-005,TPDEMO-B40,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-11-15,1000000,disbursed,2026-11-18,1000000,18,2,weekly,12,2026-11-21,
+TL-006,TPDEMO-B25,FSP-C,Chama SACCOS (test),asset,Equipment from supplier quote,2026-09-25,300000,disbursed,2026-09-26,300000,18,2,monthly,4,2026-09-28,
+TL-007,TPDEMO-B58,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-09-23,850000,disbursed,2026-09-28,850000,22,2,weekly,12,2026-10-02,
+TL-008,TPDEMO-B47,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-11-03,300000,disbursed,2026-11-04,300000,22,2,monthly,4,2026-11-07,
+TL-009,TPDEMO-B06,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-10-08,1400000,disbursed,2026-10-09,900000,18,2,monthly,6,2026-10-12,
+TL-010,TPDEMO-B50,FSP-A,Amani Microfinance (test),working capital,Stock and working capital,2026-10-17,300000,disbursed,2026-10-18,300000,36,2,weekly,8,2026-10-21,
+TL-011,TPDEMO-B34,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-10-24,950000,disbursed,2026-10-26,950000,22,2,monthly,6,2026-10-30,
+TL-012,TPDEMO-B55,FSP-A,Amani Microfinance (test),working capital,Stock and working capital,2026-11-10,1300000,disbursed,2026-11-14,800000,36,2,monthly,6,2026-11-16,
+TL-013,TPDEMO-B44,FSP-A,Amani Microfinance (test),working capital,Stock and working capital,2026-11-21,550000,disbursed,2026-11-22,400000,36,2,monthly,3,2026-11-24,
+TL-014,TPDEMO-B54,FSP-C,Chama SACCOS (test),asset,Equipment from supplier quote,2026-11-25,750000,disbursed,2026-11-26,750000,18,2,monthly,3,2026-11-28,
+TL-015,TPDEMO-B41,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-11-06,300000,disbursed,2026-11-11,200000,22,2,weekly,8,2026-11-15,
+TL-016,TPDEMO-B22,FSP-C,Chama SACCOS (test),asset,Equipment from supplier quote,2026-11-07,350000,disbursed,2026-11-12,350000,18,2,monthly,3,2026-11-13,
+TL-017,TPDEMO-B51,FSP-A,Amani Microfinance (test),working capital,Stock and working capital,2026-10-23,400000,repaid,2026-10-26,300000,36,2,monthly,3,2026-10-27,
+TL-018,TPDEMO-B35,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-10-23,900000,repaid,2026-10-28,900000,18,2,monthly,4,2026-10-29,
+TL-019,TPDEMO-B05,FSP-A,Amani Microfinance (test),asset,Equipment from supplier quote,2026-10-17,450000,repaid,2026-10-19,450000,36,2,monthly,3,2026-10-20,
+TL-020,TPDEMO-B52,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-11-01,600000,offered,2026-11-03,450000,22,2,monthly,4,,
+TL-021,TPDEMO-B04,FSP-A,Amani Microfinance (test),working capital,Stock and working capital,2026-10-08,500000,offered,2026-10-10,500000,36,2,monthly,4,,
+TL-022,TPDEMO-B33,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-11-26,1250000,offered,2026-11-29,1100000,22,2,monthly,6,,
+TL-023,TPDEMO-B11,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-09-26,650000,declined,,,,,,,,Rating below 50 or affordability
+TL-024,TPDEMO-B43,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-10-25,1650000,declined,,,,,,,,Rating below 50 or affordability
+TL-025,TPDEMO-B56,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-10-29,700000,declined,,,,,,,,Rating below 50 or affordability
+TL-026,TPDEMO-B29,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-10-04,850000,declined,,,,,,,,Rating below 50 or affordability
+TL-027,TPDEMO-B01,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-12-01,800000,requested,,,,,,,,
+TL-028,TPDEMO-B14,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-12-01,2200000,requested,,,,,,,,
+TL-029,TPDEMO-B28,FSP-A,Amani Microfinance (test),working capital,Stock and working capital,2026-11-28,650000,requested,,,,,,,,
+TL-030,TPDEMO-B31,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-12-10,1000000,requested,,,,,,,,
+TL-031,TPDEMO-B09,FSP-B,Bahari Bank (test),working capital,Stock and working capital,2026-12-03,450000,requested,,,,,,,,
+TL-032,TPDEMO-B39,FSP-C,Chama SACCOS (test),working capital,Stock and working capital,2026-11-26,850000,requested,,,,,,,,

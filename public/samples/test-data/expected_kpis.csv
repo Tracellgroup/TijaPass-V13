@@ -1,0 +1,230 @@
+﻿cut,kpi,measure,expected,note
+All businesses,1,Registered,60,
+All businesses,1,"Active (entries on 10+ of the last 30 days, 13 Nov to 12 Dec)",49,
+All businesses,2,No bank account at joining,58.3%,35 of 60
+All businesses,2,Never borrowed formally,83.3%,50 of 60
+All businesses,4,Requested (TZS),25900000,32 requests
+All businesses,4,Approved (TZS),14350000,22 approved
+All businesses,4,Financing gap (TZS),11550000,
+All businesses,4,"Stated need, next 6 months (TZS)",60510000,35 businesses
+All businesses,5,Loans approved,22,
+All businesses,5,Loans disbursed,19,
+All businesses,5,Value disbursed (TZS),12300000,
+All businesses,5,Unique borrowers,19,
+All businesses,6,Outstanding principal (TZS),8230551,
+All businesses,6,PAR30,14.7%,"loans in PAR30: TL-001, TL-003"
+All businesses,6,On-time repayment rate,74.5%,41 of 55 instalments due
+All businesses,7,Recording in period,100.0%,60 of 60
+All businesses,7,Use mobile money at joining,88.3%,53 of 60
+All businesses,8,Women-owned share,60.0%,36 of 60
+All businesses,8,Youth-owned share (35 and under),48.3%,29 of 60
+All businesses,8,Women-owned businesses funded,30.6%,11 of 36
+All businesses,8,Youth-owned businesses funded,31.0%,9 of 29
+All businesses,8,Share of loans disbursed to women,57.9%,11 of 19 loans
+All businesses,9,Asset loans,5,
+All businesses,9,Asset loan value (TZS),2800000,
+All businesses,10,"Sales, first month as the app counts it today (Sep 2026, from 14 Sep)",48721500,B9: partial month
+All businesses,10,"Sales, last month as the app counts it today (Dec 2026, to 12 Dec)",34805000,B9: partial month reads as a fall
+All businesses,10,"Sales, Oct 2026 (V13: complete months only)",84032500,
+All businesses,10,"Sales, Nov 2026 (V13: complete months only)",78592000,change -6.5%
+All businesses,10,"Profit, Oct 2026",23795500,
+All businesses,10,"Profit, Nov 2026",29856500,
+All businesses,10,Staff (as reported at joining),105,
+All businesses,Extra,Records Rating: Excellent,8,
+All businesses,Extra,Records Rating: Good,20,
+All businesses,Extra,Records Rating: Okay,12,
+All businesses,Extra,Records Rating: Poor,6,
+All businesses,Extra,Records Rating: Not checked,14,
+All businesses,Extra,Complaints received,8,
+All businesses,Extra,Complaints resolved,6,
+Women-owned,1,Registered,36,
+Women-owned,1,"Active (entries on 10+ of the last 30 days, 13 Nov to 12 Dec)",30,
+Women-owned,2,No bank account at joining,58.3%,21 of 36
+Women-owned,2,Never borrowed formally,86.1%,31 of 36
+Women-owned,4,Requested (TZS),14550000,18 requests
+Women-owned,4,Approved (TZS),9650000,13 approved
+Women-owned,4,Financing gap (TZS),4900000,
+Women-owned,4,"Stated need, next 6 months (TZS)",36310000,21 businesses
+Women-owned,5,Loans approved,13,
+Women-owned,5,Loans disbursed,11,
+Women-owned,5,Value disbursed (TZS),8100000,
+Women-owned,5,Unique borrowers,11,
+Women-owned,6,Outstanding principal (TZS),5005591,
+Women-owned,6,PAR30,14.1%,loans in PAR30: TL-003
+Women-owned,6,On-time repayment rate,75.0%,27 of 36 instalments due
+Women-owned,7,Recording in period,100.0%,36 of 36
+Women-owned,7,Use mobile money at joining,86.1%,31 of 36
+Women-owned,8,Women-owned share,100.0%,36 of 36
+Women-owned,8,Youth-owned share (35 and under),44.4%,16 of 36
+Women-owned,8,Women-owned businesses funded,30.6%,11 of 36
+Women-owned,8,Youth-owned businesses funded,43.8%,7 of 16
+Women-owned,8,Share of loans disbursed to women,100.0%,11 of 11 loans
+Women-owned,9,Asset loans,5,
+Women-owned,9,Asset loan value (TZS),2800000,
+Women-owned,10,"Sales, first month as the app counts it today (Sep 2026, from 14 Sep)",33075500,B9: partial month
+Women-owned,10,"Sales, last month as the app counts it today (Dec 2026, to 12 Dec)",24515000,B9: partial month reads as a fall
+Women-owned,10,"Sales, Oct 2026 (V13: complete months only)",58129500,
+Women-owned,10,"Sales, Nov 2026 (V13: complete months only)",54660500,change -6.0%
+Women-owned,10,"Profit, Oct 2026",15789000,
+Women-owned,10,"Profit, Nov 2026",21008000,
+Women-owned,10,Staff (as reported at joining),63,
+Women-owned,Extra,Records Rating: Excellent,3,
+Women-owned,Extra,Records Rating: Good,15,
+Women-owned,Extra,Records Rating: Okay,7,
+Women-owned,Extra,Records Rating: Poor,3,
+Women-owned,Extra,Records Rating: Not checked,8,
+Women-owned,Extra,Complaints received,6,
+Women-owned,Extra,Complaints resolved,5,
+Men-owned,1,Registered,24,
+Men-owned,1,"Active (entries on 10+ of the last 30 days, 13 Nov to 12 Dec)",19,
+Men-owned,2,No bank account at joining,58.3%,14 of 24
+Men-owned,2,Never borrowed formally,79.2%,19 of 24
+Men-owned,4,Requested (TZS),11350000,14 requests
+Men-owned,4,Approved (TZS),4700000,9 approved
+Men-owned,4,Financing gap (TZS),6650000,
+Men-owned,4,"Stated need, next 6 months (TZS)",24200000,14 businesses
+Men-owned,5,Loans approved,9,
+Men-owned,5,Loans disbursed,8,
+Men-owned,5,Value disbursed (TZS),4200000,
+Men-owned,5,Unique borrowers,8,
+Men-owned,6,Outstanding principal (TZS),3224960,
+Men-owned,6,PAR30,15.5%,loans in PAR30: TL-001
+Men-owned,6,On-time repayment rate,73.7%,14 of 19 instalments due
+Men-owned,7,Recording in period,100.0%,24 of 24
+Men-owned,7,Use mobile money at joining,91.7%,22 of 24
+Men-owned,8,Women-owned share,0.0%,0 of 24
+Men-owned,8,Youth-owned share (35 and under),54.2%,13 of 24
+Men-owned,8,Women-owned businesses funded,0.0%,0 of 0
+Men-owned,8,Youth-owned businesses funded,suppressed,2 of 13
+Men-owned,8,Share of loans disbursed to women,0.0%,0 of 8 loans
+Men-owned,9,Asset loans,0,
+Men-owned,9,Asset loan value (TZS),0,
+Men-owned,10,"Sales, first month as the app counts it today (Sep 2026, from 14 Sep)",15646000,B9: partial month
+Men-owned,10,"Sales, last month as the app counts it today (Dec 2026, to 12 Dec)",10290000,B9: partial month reads as a fall
+Men-owned,10,"Sales, Oct 2026 (V13: complete months only)",25903000,
+Men-owned,10,"Sales, Nov 2026 (V13: complete months only)",23931500,change -7.6%
+Men-owned,10,"Profit, Oct 2026",8006500,
+Men-owned,10,"Profit, Nov 2026",8848500,
+Men-owned,10,Staff (as reported at joining),42,
+Men-owned,Extra,Records Rating: Excellent,5,
+Men-owned,Extra,Records Rating: Good,5,
+Men-owned,Extra,Records Rating: Okay,5,
+Men-owned,Extra,Records Rating: Poor,3,
+Men-owned,Extra,Records Rating: Not checked,6,
+Men-owned,Extra,Complaints received,fewer than 3,
+Men-owned,Extra,Complaints resolved,fewer than 3,
+Youth (35 and under),1,Registered,29,
+Youth (35 and under),1,"Active (entries on 10+ of the last 30 days, 13 Nov to 12 Dec)",26,
+Youth (35 and under),2,No bank account at joining,62.1%,18 of 29
+Youth (35 and under),2,Never borrowed formally,82.8%,24 of 29
+Youth (35 and under),4,Requested (TZS),15150000,17 requests
+Youth (35 and under),4,Approved (TZS),7400000,11 approved
+Youth (35 and under),4,Financing gap (TZS),7750000,
+Youth (35 and under),4,"Stated need, next 6 months (TZS)",29120000,15 businesses
+Youth (35 and under),5,Loans approved,11,
+Youth (35 and under),5,Loans disbursed,9,
+Youth (35 and under),5,Value disbursed (TZS),6450000,
+Youth (35 and under),5,Unique borrowers,9,
+Youth (35 and under),6,Outstanding principal (TZS),5048547,
+Youth (35 and under),6,PAR30,0.0%,loans in PAR30: none
+Youth (35 and under),6,On-time repayment rate,83.3%,15 of 18 instalments due
+Youth (35 and under),7,Recording in period,100.0%,29 of 29
+Youth (35 and under),7,Use mobile money at joining,93.1%,27 of 29
+Youth (35 and under),8,Women-owned share,55.2%,16 of 29
+Youth (35 and under),8,Youth-owned share (35 and under),100.0%,29 of 29
+Youth (35 and under),8,Women-owned businesses funded,43.8%,7 of 16
+Youth (35 and under),8,Youth-owned businesses funded,31.0%,9 of 29
+Youth (35 and under),8,Share of loans disbursed to women,77.8%,7 of 9 loans
+Youth (35 and under),9,Asset loans,4,
+Youth (35 and under),9,Asset loan value (TZS),2500000,
+Youth (35 and under),10,"Sales, first month as the app counts it today (Sep 2026, from 14 Sep)",27108500,B9: partial month
+Youth (35 and under),10,"Sales, last month as the app counts it today (Dec 2026, to 12 Dec)",20749500,B9: partial month reads as a fall
+Youth (35 and under),10,"Sales, Oct 2026 (V13: complete months only)",48813500,
+Youth (35 and under),10,"Sales, Nov 2026 (V13: complete months only)",47767000,change -2.1%
+Youth (35 and under),10,"Profit, Oct 2026",11686000,
+Youth (35 and under),10,"Profit, Nov 2026",17174000,
+Youth (35 and under),10,Staff (as reported at joining),56,
+Youth (35 and under),Extra,Records Rating: Excellent,3,
+Youth (35 and under),Extra,Records Rating: Good,12,
+Youth (35 and under),Extra,Records Rating: Okay,6,
+Youth (35 and under),Extra,Records Rating: Poor,fewer than 3,
+Youth (35 and under),Extra,Records Rating: Not checked,6,
+Youth (35 and under),Extra,Complaints received,5,
+Youth (35 and under),Extra,Complaints resolved,3,
+Region: Dar es Salaam,1,Registered,22,
+Region: Dar es Salaam,1,"Active (entries on 10+ of the last 30 days, 13 Nov to 12 Dec)",16,
+Region: Dar es Salaam,2,No bank account at joining,59.1%,13 of 22
+Region: Dar es Salaam,2,Never borrowed formally,81.8%,18 of 22
+Region: Dar es Salaam,4,Requested (TZS),8400000,12 requests
+Region: Dar es Salaam,4,Approved (TZS),3150000,6 approved
+Region: Dar es Salaam,4,Financing gap (TZS),5250000,
+Region: Dar es Salaam,4,"Stated need, next 6 months (TZS)",15430000,11 businesses
+Region: Dar es Salaam,5,Loans approved,6,
+Region: Dar es Salaam,5,Loans disbursed,6,
+Region: Dar es Salaam,5,Value disbursed (TZS),3150000,
+Region: Dar es Salaam,5,Unique borrowers,6,
+Region: Dar es Salaam,6,Outstanding principal (TZS),2029263,
+Region: Dar es Salaam,6,PAR30,24.6%,loans in PAR30: TL-001
+Region: Dar es Salaam,6,On-time repayment rate,70.0%,7 of 10 instalments due
+Region: Dar es Salaam,7,Recording in period,100.0%,22 of 22
+Region: Dar es Salaam,7,Use mobile money at joining,90.9%,20 of 22
+Region: Dar es Salaam,8,Women-owned share,50.0%,11 of 22
+Region: Dar es Salaam,8,Youth-owned share (35 and under),45.5%,10 of 22
+Region: Dar es Salaam,8,Women-owned businesses funded,27.3%,3 of 11
+Region: Dar es Salaam,8,Youth-owned businesses funded,suppressed,2 of 10
+Region: Dar es Salaam,8,Share of loans disbursed to women,50.0%,3 of 6 loans
+Region: Dar es Salaam,9,Asset loans,fewer than 3,
+Region: Dar es Salaam,9,Asset loan value (TZS),suppressed (fewer than 3),
+Region: Dar es Salaam,10,"Sales, first month as the app counts it today (Sep 2026, from 14 Sep)",13217000,B9: partial month
+Region: Dar es Salaam,10,"Sales, last month as the app counts it today (Dec 2026, to 12 Dec)",9513500,B9: partial month reads as a fall
+Region: Dar es Salaam,10,"Sales, Oct 2026 (V13: complete months only)",23835000,
+Region: Dar es Salaam,10,"Sales, Nov 2026 (V13: complete months only)",21853000,change -8.3%
+Region: Dar es Salaam,10,"Profit, Oct 2026",6996500,
+Region: Dar es Salaam,10,"Profit, Nov 2026",7658500,
+Region: Dar es Salaam,10,Staff (as reported at joining),35,
+Region: Dar es Salaam,Extra,Records Rating: Excellent,7,
+Region: Dar es Salaam,Extra,Records Rating: Good,5,
+Region: Dar es Salaam,Extra,Records Rating: Okay,fewer than 3,
+Region: Dar es Salaam,Extra,Records Rating: Poor,fewer than 3,
+Region: Dar es Salaam,Extra,Records Rating: Not checked,6,
+Region: Dar es Salaam,Extra,Complaints received,fewer than 3,
+Region: Dar es Salaam,Extra,Complaints resolved,0,
+Region: Arusha,all,Group shown,hidden,only 8 businesses; minimum group is 10
+Region: all except Dar es Salaam,1,Registered,38,
+Region: all except Dar es Salaam,1,"Active (entries on 10+ of the last 30 days, 13 Nov to 12 Dec)",33,
+Region: all except Dar es Salaam,2,No bank account at joining,57.9%,22 of 38
+Region: all except Dar es Salaam,2,Never borrowed formally,84.2%,32 of 38
+Region: all except Dar es Salaam,4,Requested (TZS),17500000,20 requests
+Region: all except Dar es Salaam,4,Approved (TZS),11200000,16 approved
+Region: all except Dar es Salaam,4,Financing gap (TZS),6300000,
+Region: all except Dar es Salaam,4,"Stated need, next 6 months (TZS)",45080000,24 businesses
+Region: all except Dar es Salaam,5,Loans approved,16,
+Region: all except Dar es Salaam,5,Loans disbursed,13,
+Region: all except Dar es Salaam,5,Value disbursed (TZS),9150000,
+Region: all except Dar es Salaam,5,Unique borrowers,13,
+Region: all except Dar es Salaam,6,Outstanding principal (TZS),6201288,
+Region: all except Dar es Salaam,6,PAR30,11.4%,loans in PAR30: TL-003
+Region: all except Dar es Salaam,6,On-time repayment rate,75.6%,34 of 45 instalments due
+Region: all except Dar es Salaam,7,Recording in period,100.0%,38 of 38
+Region: all except Dar es Salaam,7,Use mobile money at joining,86.8%,33 of 38
+Region: all except Dar es Salaam,8,Women-owned share,65.8%,25 of 38
+Region: all except Dar es Salaam,8,Youth-owned share (35 and under),50.0%,19 of 38
+Region: all except Dar es Salaam,8,Women-owned businesses funded,32.0%,8 of 25
+Region: all except Dar es Salaam,8,Youth-owned businesses funded,36.8%,7 of 19
+Region: all except Dar es Salaam,8,Share of loans disbursed to women,61.5%,8 of 13 loans
+Region: all except Dar es Salaam,9,Asset loans,3,
+Region: all except Dar es Salaam,9,Asset loan value (TZS),2150000,
+Region: all except Dar es Salaam,10,"Sales, first month as the app counts it today (Sep 2026, from 14 Sep)",35504500,B9: partial month
+Region: all except Dar es Salaam,10,"Sales, last month as the app counts it today (Dec 2026, to 12 Dec)",25291500,B9: partial month reads as a fall
+Region: all except Dar es Salaam,10,"Sales, Oct 2026 (V13: complete months only)",60197500,
+Region: all except Dar es Salaam,10,"Sales, Nov 2026 (V13: complete months only)",56739000,change -5.7%
+Region: all except Dar es Salaam,10,"Profit, Oct 2026",16799000,
+Region: all except Dar es Salaam,10,"Profit, Nov 2026",22198000,
+Region: all except Dar es Salaam,10,Staff (as reported at joining),70,
+Region: all except Dar es Salaam,Extra,Records Rating: Excellent,fewer than 3,
+Region: all except Dar es Salaam,Extra,Records Rating: Good,15,
+Region: all except Dar es Salaam,Extra,Records Rating: Okay,10,
+Region: all except Dar es Salaam,Extra,Records Rating: Poor,4,
+Region: all except Dar es Salaam,Extra,Records Rating: Not checked,8,
+Region: all except Dar es Salaam,Extra,Complaints received,7,
+Region: all except Dar es Salaam,Extra,Complaints resolved,6,

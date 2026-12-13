@@ -1,0 +1,9 @@
+﻿complaint_id,business_id,received_date,topic,status,resolved_date
+TC-01,TPDEMO-B43,2026-10-18,Officer visit came late,resolved,2026-10-27
+TC-02,TPDEMO-B39,2026-11-04,Rating lower than expected,resolved,2026-11-06
+TC-03,TPDEMO-B14,2026-10-02,Payment for package not reflected,resolved,2026-10-08
+TC-04,TPDEMO-B58,2026-10-10,Could not close day offline,resolved,2026-10-17
+TC-05,TPDEMO-B16,2026-10-22,Loan offer took too long,resolved,2026-10-25
+TC-06,TPDEMO-B20,2026-11-22,Wrong amount read from voice entry,resolved,2026-12-01
+TC-07,TPDEMO-B05,2026-10-10,SMS code not received,open,
+TC-08,TPDEMO-B11,2026-10-15,Asked to share records with new lender,open,
